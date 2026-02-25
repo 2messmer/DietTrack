@@ -1,0 +1,7 @@
+# Ignore CodeBlocks files
+*.cbp
+*.layout
+
+# Ignore compiled files
+*.exe
+*.o
